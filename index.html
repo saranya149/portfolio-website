@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saranya Thangaraju — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="bg-anim">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="stars"></div>
+</div>
+
+<nav>
+  <div class="wrap">
+    <div class="brand" onclick="document.getElementById('hero').scrollIntoView({behavior:'smooth'});" style="cursor:pointer;">Saranya T</div>
+    <div class="navlinks">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text-card">
+      <h1 class="hero-title">Hi, I'm <span class="grad-text">Saranya</span></h1>
+      <div class="hero-role">Junior System Administrator &amp; Azure Cloud Engineer</div>
+      <p class="hero-sub">I build and manage reliable Linux &amp; Azure infrastructure — secure, well-monitored, and easy to scale. Let's build something dependable together.</p>
+      <div class="hero-actions">
+        <a href="javascript:void(0)" class="btn btn-primary" onclick="openResume()">
+          <svg viewBox="0 0 384 512" width="14" height="14" fill="currentColor"><path d="M224 136V0H24C10.7 0 0 10.7 0 24v464c0 13.3 10.7 24 24 24h336c13.3 0 24-10.7 24-24V160H248c-13.2 0-24-10.8-24-24zm76.45 211.36l-96.42 95.7c-6.65 6.61-17.39 6.61-24.04 0l-96.42-95.7C73.42 337.29 80.63 320 94.82 320H160v-80c0-8.84 7.16-16 16-16h32c8.84 0 16 7.16 16 16v80h65.18c14.19 0 21.4 17.29 11.27 27.36zM377 105L279.1 7c-4.5-4.5-10.6-7-17-7H256v128h128v-6.1c0-6.3-2.5-12.4-7-16.9z"/></svg>
+          View Resume
+        </a>
+        <div class="socials" style="margin-top:0;">
+          <a href="https://www.linkedin.com/in/saranya-t-7079922a2" target="_blank" rel="noopener" class="soc" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 448 512" width="16" height="16" fill="currentColor"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+          </a>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener" class="soc" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 496 512" width="16" height="16" fill="currentColor"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-glow"></div>
+      <div class="hero-photo-ring">
+        <div class="hero-photo-inner">
+          <img src="WhatsApp Image 2026-07-10 at 11.03.24 AM.jpeg" >
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">About &amp; Background</div>
+      <div class="sec-title">Who I Am</div>
+    </div>
+    <div class="split-grid reveal">
+      <div class="about-card">
+        <p>A Computer Science graduate with hands-on training as a <strong>Linux and Azure Administrator</strong>, experienced in managing Linux servers — user management, file systems, and package management included. Skilled in Azure services such as <strong>Virtual Machines, Virtual Networks, Storage Accounts, and Azure Active Directory</strong>, with a focus on monitoring, backup, patching, and performance optimization. Strong at troubleshooting Linux, networking, and cloud issues, always with security best practices in mind.</p>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-deg">B.E. — Computer Science &amp; Engineering</div>
+          <div class="edu-inst">Jayalakshmi Institute of Technology</div>
+          <div class="edu-meta"><span class="edu-score">8.45</span><span class="edu-yrs">2022 – 2026</span></div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-deg">Higher Secondary (12th)</div>
+          <div class="edu-inst">Government Model School</div>
+          <div class="edu-meta"><span class="edu-score">71%</span><span class="edu-yrs">2021 – 2022</span></div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-deg">Secondary (10th)</div>
+          <div class="edu-inst">Government Model School</div>
+          <div class="edu-meta"><span class="edu-score">60.4%</span><span class="edu-yrs">2019 – 2020</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">What I Know</div>
+      <div class="sec-title">Skills &amp; Tools</div>
+    </div>
+    <div class="skill-cols reveal">
+      <div class="skill-card">
+        <div class="skill-card-head"><div class="icon">🐧</div><h3>Linux Administration</h3></div>
+        <div class="pill-row">
+          <span class="pill">CentOS / Alma / Ubuntu</span>
+          <span class="pill">FTP · NFS · Samba · Apache · DNS</span>
+          <span class="pill">DNF · RPM · YUM</span>
+          <span class="pill">SELinux &amp; permissions</span>
+          <span class="pill">tar &amp; sudo backups</span>
+          <span class="pill">LVM · EXT4 · XFS</span>
+          <span class="pill">netstat · nslookup · top</span>
+          <span class="pill">Cron automation</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-head"><div class="icon">☁️</div><h3>Microsoft Azure</h3></div>
+        <div class="pill-row">
+          <span class="pill">Virtual Machines</span>
+          <span class="pill">VNet · Subnets · NSG</span>
+          <span class="pill">Availability Sets / Zones</span>
+          <span class="pill">NAT Gateway · VNet Peering</span>
+          <span class="pill">Load Balancer</span>
+          <span class="pill">Storage Accounts &amp; File Shares</span>
+          <span class="pill">VM Scale Sets</span>
+          <span class="pill">Microsoft Entra ID</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">What I've Built</div>
+      <div class="sec-title">Projects</div>
+    </div>
+    <div class="proj-grid reveal">
+      <div class="proj-card">
+        <div class="proj-icon">⚙️</div>
+        <h3 class="proj-title">DevOps Automation Pipeline Deployment Using IaC</h3>
+        <ul class="proj-list">
+          <li>Built an automated CI/CD pipeline using Terraform (IaC) and Azure DevOps, provisioning Azure infrastructure (Virtual Machine, VNet, Load Balancer, NSG) automatically with zero manual setup.</li>
+          <li>Integrated Azure Monitor and Azure Key Vault for continuous monitoring and secure secrets management, improving deployment reliability and reducing manual effort.</li>
+        </ul>
+        <div class="proj-tags">
+          <span class="pill">Terraform</span>
+          <span class="pill">Azure DevOps</span>
+          <span class="pill">Azure Monitor</span>
+          <span class="pill">Key Vault</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">Career</div>
+      <div class="sec-title">Experience</div>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-card">
+          <div class="tl-time">3 Months</div>
+          <div class="tl-role">Linux &amp; Azure Cloud Intern</div>
+          <div class="tl-org">Vsphere Technologies</div>
+          <ul class="tl-list">
+            <li>Performed Linux administration — user management, file systems, permission control, shell-based troubleshooting.</li>
+            <li>Deployed and managed Azure Virtual Machines, learning resource groups, availability, and networking fundamentals.</li>
+            <li>Supported Azure-based web application hosting, gaining exposure to real cloud deployment workflows.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="contact-head reveal">
+    </div>
+
+    <div class="contact-split reveal">
+      <!-- LEFT: contact info -->
+      <div class="contact-info-card">
+        <h3>Contact Information</h3>
+
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="info-label">Location</div>
+            <div class="info-value">Bangalore, Karnataka, India</div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" style="display:none"/><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="info-label">Email</div>
+            <div class="info-value"><a href="mailto:saranyasaranya2635@gmail.com">saranyasaranya2635@gmail.com</a></div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="info-label">Phone</div>
+            <div class="info-value"><a href="tel:+919345209646">+91 93452 09646</a></div>
+          </div>
+        </div>
+
+        <div class="contact-divider"></div>
+        <div class="socials" style="margin-top:0;">
+          <a href="https://www.linkedin.com/in/saranya-t-7079922a2" target="_blank" rel="noopener" class="soc" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 448 512" width="16" height="16" fill="currentColor"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+          </a>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener" class="soc" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 496 512" width="16" height="16" fill="currentColor"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: contact form -->
+      <div class="contact-form-card">
+        <h3>Send a Message</h3>
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" placeholder="your.email@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-subject">Subject</label>
+            <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" required>
+          </div>
+          <div class="form-group">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" placeholder="Tell me about the role or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-send" id="cf-submit-btn">Send Message</button>
+          <p class="form-note">Your message goes straight to saranyasaranya2635@gmail.com</p>
+          <div id="cf-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="foot-note">© 2026  Designed & Developed by Saranya T </div>
+  </div>
+</footer>
+
+
+
+
+</div>
+<div id="resume-modal" style="display:none; position:fixed; inset:0; background:rgba(10,10,20,0.75); z-index:9999; align-items:center; justify-content:center; padding:16px;">
+  <div style="background:#f0f0f3; width:100%; max-width:960px; height:95vh; border-radius:12px; overflow:hidden; position:relative; box-shadow:0 20px 60px rgba(0,0,0,0.4); display:flex; flex-direction:column;">
+    <button onclick="closeResume()" aria-label="Close" style="position:absolute; top:10px; right:10px; z-index:10; width:36px; height:36px; border-radius:50%; border:none; background:#1F3864; color:#fff; font-size:18px; cursor:pointer; line-height:1;">&times;</button>
+    <div id="resume-pages" style="flex:1; overflow-y:auto; padding:20px; display:flex; flex-direction:column; align-items:center; gap:14px;">
+      <div id="resume-loading" style="color:#555; padding:40px;">Loading resume…</div>
+    </div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
