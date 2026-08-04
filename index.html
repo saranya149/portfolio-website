@@ -509,7 +509,9 @@ footer .foot-note{ text-align:center; color: var(--text-muted); font-size:12.5px
       <!-- RIGHT: contact form -->
       <div class="contact-form-card">
         <h3>Send a Message</h3>
-        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <form id="contactForm" action="https://formsubmit.co/ajax/saranyasaranya2635@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New portfolio contact form submission">
+          <input type="hidden" name="_captcha" value="false">
           <div class="form-row-2">
             <div class="form-group">
               <label for="cf-name">Name</label>
@@ -554,6 +556,7 @@ footer .foot-note{ text-align:center; color: var(--text-muted); font-size:12.5px
   const contactForm = document.getElementById('contactForm');
   const submitBtn = document.getElementById('cf-submit-btn');
   const statusEl = document.getElementById('cf-status');
+  const mailToAddress = 'saranyasaranya2635@gmail.com';
 
   if (contactForm){
     contactForm.addEventListener('submit', async function(e){
@@ -578,8 +581,14 @@ footer .foot-note{ text-align:center; color: var(--text-muted); font-size:12.5px
           throw new Error('Form submission failed');
         }
       } catch (err) {
-        statusEl.textContent = '⚠ Could not send automatically. Please email me directly at saranyasaranya2635@gmail.com';
-        statusEl.classList.add('error');
+        const formData = new FormData(contactForm);
+        const subject = encodeURIComponent(formData.get('subject') || 'Portfolio Contact');
+        const body = encodeURIComponent(
+          `Name: ${formData.get('name') || ''}\nEmail: ${formData.get('email') || ''}\n\n${formData.get('message') || ''}`
+        );
+        window.location.href = `mailto:${mailToAddress}?subject=${subject}&body=${body}`;
+        statusEl.textContent = 'Opening your email app…';
+        statusEl.classList.add('success');
       } finally {
         if (submitBtn) submitBtn.disabled = false;
       }
